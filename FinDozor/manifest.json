@@ -1,0 +1,40 @@
+{
+  "manifest_version": 3,
+  "name": "ФинДозор — проверка объявлений",
+  "description": "Замечает признаки сомнительных выплат, подработок, финансовых схем и ложных системных окон. Проверка текста на устройстве.",
+  "version": "13.0.0",
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "http://*/*",
+    "https://*/*"
+  ],
+  "action": {
+    "default_title": "ФинДозор",
+    "default_popup": "popup.html"
+  },
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "run_at": "document_idle",
+      "all_frames": true,
+      "js": [
+        "weights.js",
+        "engine.js",
+        "scanner.js"
+      ],
+      "css": [
+        "marks.css"
+      ]
+    }
+  ]
+}

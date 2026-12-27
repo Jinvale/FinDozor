@@ -1,0 +1,10 @@
+/* Styling never adds a box, frame or tint to an image or its container. */
+::highlight(findozor13-copy) {
+ color: #442000;
+ background-color: #ffda92;
+ text-decoration: underline solid #ba5200 2px;
+}
+[data-fd13-line] {
+ text-decoration: underline solid #d16200 2px !important;
+ text-underline-offset: 3px !important;
+}

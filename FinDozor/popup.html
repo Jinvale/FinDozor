@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><title>ФинДозор</title><link rel="stylesheet" href="style.css"></head>
+<body class="popup">
+<header><img width="34" height="34" src="icon48.png" alt=""><b>ФинДозор</b><span>13.0</span></header>
+<main>
+<section class="panel">
+<label class="switch">Проверять страницы<input type="checkbox" id="enabled" checked><i></i></label>
+<div id="status" role="status">Подключение к вкладке…</div>
+<button id="explain" class="link" hidden>Что сработало?</button>
+<div id="snippet" hidden></div>
+<button id="focus" hidden>Показать на странице</button>
+<button id="rescan" class="link">Проверить заново</button>
+</section>
+<label for="text"><b>Проверить сообщение</b></label>
+<textarea id="text" rows="3" maxlength="4000" placeholder="Вставь текст объявления или предупреждения"></textarea>
+<button id="run">Проверить текст</button>
+<div id="answer" role="status" hidden></div>
+<p class="hint">Текст остаётся на устройстве. Проверяем только текст. Картинки и видео не анализируем.</p>
+<a target="_blank" rel="noopener" href="demo.html">Открыть учебную ленту ↗</a>
+</main>
+<script src="weights.js"></script><script src="engine.js"></script><script src="popup.js"></script>
+</body></html>

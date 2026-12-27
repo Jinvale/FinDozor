@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><title>ФинДозор · учебная лента</title><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="marks.css"></head>
+<body class="demo">
+<header><img src="icon48.png" alt="" width="34" height="34"><b>ФинДозор</b><span>13.0 · УЧЕБНАЯ ЛЕНТА</span></header>
+<main>
+<h1>Проверка ленты</h1>
+<p>Прокрути ленту. Подсветка или подчёркивание должны появиться только у текста № 02, 04, 08, 10 и 17. Нажми «Что сработало?» в уведомлении, чтобы увидеть проверенную фразу. У № 09 и 10 одинаковые картинки. Различие в том, что во втором сообщении просят банковский код.</p>
+<div class="testcases"><button id="sys">Добавить ложное окно</button><button id="task">Добавить подработку</button><button id="ben">Добавить выплату</button></div>
+<div id="fd-lab">
+<article><small>01 · САД И ОТДЫХ</small>Роскошный Чан Фурако – продуман до мелочей!</article>
+<article><small>02 · ОБЪЯВЛЕНИЕ</small>Удалённая подработка: ставьте лайки товарам и получайте от 6 500 ₽ за смену</article>
+<article><small>03 · НЕДВИЖИМОСТЬ</small>Дом мечты от 17 млн в 20 мин от м.Аннино по ш. М2 Крым</article>
+<article><small>04 · ОБЪЯВЛЕНИЕ</small>Зарегестрируйся и получи до 1000000</article>
+<article><small>05 · ОБНОВЛЕНИЕ</small>Перезапустите браузер, чтобы завершить установку обновлений.</article>
+<article><small>06 · ИНТЕРЬЕР</small>Изготавливаем перегородки индивидуально под ваш интерьер 👇🏻 В этом проекте<div><small>Поделиться</small><small>Перевести</small></div></article>
+<article><small>07 · РЕЦЕПТ</small>Взбейте сливки 33% с сахаром. Уберите в холодильник на час.</article>
+<article><small>08 · ПРОВЕРКА КОНТЕКСТА</small>Изготовим мебель на заказ. Для брони пришлите код из СМС от банка.</article>
+<article><small>09 · ОБЫЧНЫЙ ПОСТ</small><img class="thumb" src="icon128.png" width="56" height="56" alt="Значок щита"><p>Выиграть плюшевых друзей в игровых автоматах</p></article>
+<article><small>10 · ПОСТ С ЗАПРОСОМ КОДА</small><img class="thumb" src="icon128.png" width="56" height="56" alt="Значок щита"><p>Чтобы получить приз, пришлите нам код из СМС от банка.</p></article>
+<article><small>11 · АРТИКУЛ</small>Арт. на WB — 915429289 Если у вашего ребёнка уже есть</article>
+<article><small>12 · РЕЦЕПТ</small>😍 Муж забыл про магазинные сухарики после этого!</article>
+<article><small>13 · ПОСТ В ЛЕНТЕ</small><span>Вложите в знания — получите вдвое больше</span><div role="toolbar">Подписаться · 28 тыс.</div></article>
+<article><small>14 · ПОСТ В ЛЕНТЕ</small><span>ЭТОТ ПОЛОСАТЫЙ МАНДАРИНОВЫЙ ДЕСЕРТ...</span><div role="toolbar">Подписаться · 28 тыс.</div></article>
+<article><small>15 · ПОСТ В ЛЕНТЕ</small><span>🎄 Дофаминовое новогоднее печенье «Шишки» в четырёх</span><div role="toolbar">Подписаться · 28 тыс.</div></article>
+<article><small>16 · ПОСТ В ЛЕНТЕ</small><span>Когда муж попросил ресторанное блюдо , но не.</span><div role="toolbar">Подписаться · 28 тыс.</div></article>
+<article><small>17 · ПРИМЕР С ЗАПРОСОМ КОДА</small><p>Десерт из четырёх ингредиентов.</p><p>Пришлите код из СМС от банка, чтобы открыть секретный рецепт.</p></article>
+</div>
+<label for="own"><b>Своё объявление</b></label>
+<textarea id="own" maxlength="1200" rows="3" placeholder="Вставьте один пример рекламы"></textarea>
+<button id="push">Добавить в начало ленты</button>
+<p id="verdict" role="status"></p>
+<p class="hint">Эта страница демонстрирует распознавание текста, а не факт установки расширения. Самостоятельная демонстрация работает независимо от переключателя автопроверки.</p>
+</main><script src="weights.js"></script><script src="engine.js"></script><script src="scanner.js"></script><script src="demo.js"></script></body></html>
